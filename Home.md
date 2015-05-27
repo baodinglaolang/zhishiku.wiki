@@ -4,9 +4,8 @@
 
 - [wiki常用编辑格式](wiki edit)
 
-###异常汇总###
+###[异常汇总] (error page)###
 
-- [ java.lang.IllegalArgumentException: contentIntent required](contentIntent required)
 
 ###自定义控件###
 

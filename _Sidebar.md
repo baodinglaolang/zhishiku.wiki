@@ -1,48 +1,26 @@
 ## 目录 ##
 
-###写作###
+###Wiki相关###
 
-- [Time Will Tell](http://blog.163.com/hailin_xin/)
-- [Think different](http://www.lofter.com/)
-- [简书](http://jianshu.io/writer#/)
-- [Let’s Learn English@CUMT-BJ](http://cumtbj.sinaapp.com/)
+- [wiki常用编辑格式](wiki edit)
 
-###Mooc学院###
+###异常汇总###
 
-- [网易公开课](http://open.163.com/)
-- [网易云课堂](http://study.163.com/cloud/myCloudClass.htm#/cloudClass/index)
-- [coursera](https://www.coursera.org/)
-- [udacity](https://www.udacity.com)
-- [novoed](https://novoed.com/)
-- [edX](https://courses.edx.org/dashboard)
-- [学堂在线](https://www.xuetangx.com/)
-- [class.stanford.edu](class.stanford.edu)
-- [http://ocw.mit.edu/](http://ocw.mit.edu/)
+- [ java.lang.IllegalArgumentException: contentIntent required](contentIntent required)
 
-###编程###
+###自定义控件###
 
-- [SinaAppEngine](http://sae.sina.com.cn/?m=front)
-- [百度开放云](http://developer.baidu.com/)
-- [Google App Engine](https://developers.google.com/appengine/docs/)
-- [Heroku](https://devcenter.heroku.com)
-- [Firefox devlopers](https://marketplace.firefox.com/developers/)
-- [codeschool](https://www.codeschool.com/)
-- [GitCafe](http://gitcafe.com/)
-- [Github](https://github.com/conanxin)
-- [codecademy](http://www.codecademy.com/zh/dashboard)
 
-###管理###
+###Android 源码相关###
 
-- [Trello](https://trello.com/)
-- [teambition](https://www.teambition.com/projects)
-- [podio](https://podio.com/home)
-- [asana](https://app.asana.com/)
+- [资源](android source res)
+- [编译](android source make)
 
-###英语###
+###代码基础库###
 
-- [译言](http://www.yeeyan.org/?from_com)
-- [quora](http://www.quora.com/)
-- [财富](http://www.fortunechina.com/)
-- [纽约时报](http://cn.nytimes.com/)
-- [FT](http://www.ft.com/home/uk)
-- [medium](https://medium.com/)
+- [下载器](android code download)
+- [Net](android code net)
+- [File](android code file)
+
+###研发工具###
+- [Nodejs + mysql + webstorm](Nodejs + mysql + webstorm)

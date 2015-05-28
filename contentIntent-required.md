@@ -1,0 +1,3 @@
+今天遇到一个异常，是在notificationManager.notify的时候发生的，原因是我发出了同一个id的notification，但是两个notification有一个没有设置contentIntent。
+
+以前一直在4.0的机子上跑是没有问题的，在2.3上就会出现异常。有同样问题的同学注意了。

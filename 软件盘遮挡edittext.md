@@ -12,6 +12,5 @@
 解决遮挡问题主要靠 adjustResize、adjustPan这两个
 adjustResize会压缩当前layout，你的布局可能会被挤扁，而且有一个BUG就是多次弹出键盘后，此压缩效果失效
 adjustPan 这个会平移窗口，但同样会有如上的BUG
-
 最终解决方案：ScrollView + stateUnspecified，每次都会将窗口平移，并可手动移动窗口位置
 

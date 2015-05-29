@@ -1,6 +1,6 @@
 通过资源name获取其ID，有时候仅知道资源的名称，并不知道R里面的ID，就可以用下面的方法，封装了部分类型
 
-`public class GRes {
+	public class GRes {
 
 	public static int initLayoutRes(Context context, String name) {
 		Resources resources = context.getResources();
@@ -25,4 +25,4 @@
 				.getIdentifier(name, "string", context.getPackageName());
 	}
 
-}`
+	}

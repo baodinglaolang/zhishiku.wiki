@@ -26,6 +26,6 @@
 ###研发工具###
 - [Nodejs + mysql + webstorm](Nodejs + mysql + webstorm)
 
-###[异常汇总] (error page)###
+###[异常汇总] (异常汇总)###
 
 

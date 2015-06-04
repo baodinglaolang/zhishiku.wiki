@@ -7,7 +7,7 @@
 ###技巧经验###
 
 - [布局技巧](Layout Experience page)
-- [数据库技巧]  (Layout Experience page1)
+- [数据库技巧]  (数据库技巧)
 
 ###自定义控件###
 

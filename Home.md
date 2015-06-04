@@ -24,7 +24,6 @@
 - [File](android code file)
 
 ###研发工具###
-- [Nodejs + mysql + webstorm](Nodejs + mysql + webstorm)
 - [Eclipse 各插件](Eclipse 各插件)
 
 ###[异常汇总] (异常汇总)###

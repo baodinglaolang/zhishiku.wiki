@@ -2,3 +2,4 @@
 ***
 * [Android开源项目](http://www.trinea.cn/android/android-open-source-projects-view/)
 * [Android快速开发框架 UltimateAndroid](https://github.com/cymcsg/UltimateAndroid#chinese_introduction)
+* [值得推荐的android开源框架](http://coolshell.info/blog/2014/10/android-opensource.html)
